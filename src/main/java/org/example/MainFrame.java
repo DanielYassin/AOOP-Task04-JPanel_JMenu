@@ -15,6 +15,7 @@ public class MainFrame extends JFrame {
         initializeComponents();
         setupLayout();
         addMenuToMenuBar();
+        actionListener();
 
         setJMenuBar(menuBar);
         add(mainPanel);
@@ -104,6 +105,10 @@ public class MainFrame extends JFrame {
     public void actionListener() {
         aboutItem.addActionListener((e) -> {
             cardLayout.show(mainPanel, "aboutPanel");
+        });
+
+        newItem.addActionListener((e) -> {
+            cardLayout.show(mainPanel, "openPanel");
         });
 
     }
