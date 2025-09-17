@@ -11,6 +11,7 @@ public class MainFrame extends JFrame {
     //constructor
     MainFrame(){
         initializeComponents();
+        setupLayout();
 
         setJMenuBar(menuBar);
         add(mainPanel);
@@ -27,5 +28,12 @@ public class MainFrame extends JFrame {
         aboutPanel = new JPanel();
         openPanel.add(new JLabel("Open Panel"));
         aboutPanel.add(new JLabel("About Panel"));
+    }
+    private void setupLayout() {
+        mainPanel.add(openPanel, "openPanel");
+        mainPanel.add(aboutPanel, "aboutPanel");
+        cardLayout.show(mainPanel, "openPanel");
+        setJMenuBar(menuBar);
+        add(mainPanel);
     }
 }
