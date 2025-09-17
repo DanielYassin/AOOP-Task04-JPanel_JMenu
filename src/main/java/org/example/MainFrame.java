@@ -7,6 +7,7 @@ public class MainFrame extends JFrame {
     JPanel mainPanel,openPanel,aboutPanel;
     CardLayout cardLayout;
     JMenuBar menuBar;
+    JMenu fileMenu, helpMenu, subMenu;
 
     //constructor
     MainFrame(){
@@ -35,5 +36,16 @@ public class MainFrame extends JFrame {
         cardLayout.show(mainPanel, "openPanel");
         setJMenuBar(menuBar);
         add(mainPanel);
+    }
+    public JMenu createFileMenu() {
+        fileMenu = new JMenu("File");
+
+        return fileMenu;
+    }
+    public JMenu createHelpMenu() {
+        helpMenu = new JMenu("Help");
+
+
+        return helpMenu;
     }
 }
