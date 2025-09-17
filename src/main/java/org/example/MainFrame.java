@@ -99,4 +99,12 @@ public class MainFrame extends JFrame {
         menuBar.add(createFileMenu());
         menuBar.add(createHelpMenu());
     }
+
+    //method to add action listener
+    public void actionListener() {
+        aboutItem.addActionListener((e) -> {
+            cardLayout.show(mainPanel, "aboutPanel");
+        });
+
+    }
 }
