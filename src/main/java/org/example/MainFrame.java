@@ -8,6 +8,7 @@ public class MainFrame extends JFrame {
     CardLayout cardLayout;
     JMenuBar menuBar;
     JMenu fileMenu, helpMenu, subMenu;
+    JMenuItem newItem, openItem, saveItem, exitItem, aboutItem, contactItem;
 
     //constructor
     MainFrame(){
@@ -47,5 +48,11 @@ public class MainFrame extends JFrame {
 
 
         return helpMenu;
+    }
+    public void itemForFileMenu() {
+        newItem = new JMenuItem("New");
+        openItem = new JMenuItem("Open");
+        saveItem = new JMenuItem("Save");
+        exitItem = new JMenuItem("Exit");
     }
 }
