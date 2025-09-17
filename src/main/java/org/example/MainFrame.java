@@ -14,6 +14,7 @@ public class MainFrame extends JFrame {
     MainFrame(){
         initializeComponents();
         setupLayout();
+        addMenuToMenuBar();
 
         setJMenuBar(menuBar);
         add(mainPanel);
@@ -32,7 +33,7 @@ public class MainFrame extends JFrame {
         openPanel.add(new JLabel("Open Panel"));
         aboutPanel.add(new JLabel("About Panel"));
     }
-    //method to setup layout
+    //method to set up layout
     private void setupLayout() {
         mainPanel.add(openPanel, "openPanel");
         mainPanel.add(aboutPanel, "aboutPanel");
@@ -91,5 +92,11 @@ public class MainFrame extends JFrame {
         subMenu.add(new JMenuItem("Text File"));
         subMenu.add(new JMenuItem("PDF File"));
         subMenu.add(new JMenuItem("Word File"));
+    }
+
+    //method to add menu to menu bar
+    public void addMenuToMenuBar() {
+        menuBar.add(createFileMenu());
+        menuBar.add(createHelpMenu());
     }
 }
